@@ -44,38 +44,29 @@ const LetterEditor = () => {
         <LetterWrap>
             <Title>LETTER FROM THE EDITOR</Title>
             <Body>
-            <p>Dear reader,</p>
+                <p>Dear reader,</p>
 
                 <p>
-                The last three years of Columbia’s history have been marked by an extraordinary pace of administrative turnover. Four presidents—Lee Bollinger, Minouche Shafik, Katrina Armstrong, and Claire Shipman—have assumed the fraught yet influential mantle, shaping University culture and policy with their singular approaches. Spectator Opinion contributors have chronicled the debates and milestones that accompanied each administration. “At the Helm” is a retrospective of such content, as written by past and present Columbians from four University presidencies. 
+                Columbia students have long understood that one of the surest things about their college education is its eventual end. It is this inevitability that sparks prolonged deliberations over how our time here ought to be spent. As graduation approaches, the question becomes increasingly urgent: is college the moment to hone in on our preprofessional pursuits, or to instead lean into our impractical passions? There is no formula dictating how a Columbia student might answer this question, and neither path is without risk. Résumé bloat and fanciful post-college thinking are equally threatening. 
                 </p>
 
                 <p>
-                In these articles on University presidents, contributors to Spectator’s opinion page have evaluated the effectiveness of these leaders and their own aspirations for University governance. A recurring question moors these pieces: how can University presidents balance their authority and vision with the priorities and agency of Columbia’s constituencies?
+                Drawing on concerns born from the uncertainties of post-graduation life, students confront encroaching preprofessionalism in the pages of Spectator. “Degrees of Ambition” is a retrospective of Opinion pieces, authored by Columbia students and professors across six decades. Throughout these 10 pieces, authors give into preprofessional pressures, urge those in our community to retain their curiosities, and negotiate a middle ground that honors both ambition and exploration. Whatever their argument, each stance is thoughtfully shaped by an understanding of Columbia’s liberal arts ethos. 
                 </p>
 
                 <p>
-                This edition of the Scope begins with former University President Lee Bollinger’s tenure, spanning 2002 to 2023. Bollinger’s 21-year tenure was as much characterized by his staunch defense of free speech and efforts to grow the University’s endowment as it was by his polarizing push for the Manhattanville expansion and Columbia’s U.S. News and World Report scandal. Our retrospective, then, moves on to former University President Minouche Shafik’s comparatively brief tenure, a 13-month long period that saw significant controversy over Shafik’s challenges to shared University governance amid campus demonstrations over the war in Gaza and concurrent participation in U.S. congressional hearings. 
+                In this edition of the Scope, I offer a series of juncture points in Columbia’s ongoing conversation around preprofessionalism, aiming to illustrate the flux and evolution of students’ unease over the decades. Each of these pieces takes to task either the presence or absence of preprofessional structures at the University. For example, in the earliest piece in this curated archive, from 1965, Spectator’s editorial board critiques the absence of a general career office, which at the time existed only to guide premedical students. A forum, similar to Opinion’s current Discourse and Debates, finds Columbians bracing themselves for the College’s introduction of a business concentration in 2010. An op-ed examines the founding of Columbia’s Human Rights and Sustainable Development programs in the early 2010s, considering the programs’ efforts to merge liberal arts learning with real-world relevance. The most recent entry, from 2025, takes aim at the latest—and possibly strongest—manifestation of professional preparation: the proliferation of investment and consulting clubs on campus, which have become ever-present in student life. Within this archive, Opinion contributors wrestle with their beliefs about preprofessionalism—and their own self-schema—amid Columbia’s changing landscape.
                 </p>
 
                 <p>
-                Assuming the presidency in the wake of campus turmoil, Katrina Armstrong issued apologies to those hurt by arrests of pro-Palestinian protestors during Shafik’s presidency while redoubling efforts to combat antisemitism on campus. The final month of Armstrong’s presidency saw the first round of Donald Trump’s federal funding cuts to Columbia. Columbia’s acting University President Claire Shipman then assumed the role, taking on responsibility for the Trump administration’s repeated attacks on the University and stewarding a presidency defined by the unilateral decision-making of the board of trustees and senior administration. 
-                </p>
-
-                <p>
-                In this edition of the Scope, I, along with Spectator’s editorial board, seek to offer a variety of viewpoints on the ways that Columbia’s presidents impact the communities they serve. Though Spectator’s editorial board has always endeavored to give campus discourse its full shape and weight, the Scope, like the broader archive, is a necessarily incomplete form. Take these lacunae as an invitation to probe more documentation and dialogue with other Columbians independently. As we near the semester’s end and anticipate the arrival of a new president this coming January, we hope this Scope contextualizes Columbia’s leadership and encourages readers to interrogate their role in shaping future conversations on University governance.
-                </p>
-
-                <p>
-                Uniquely, this Scope serves as a companion piece to Opinion’s podcast episode, “In Search of Effective Leadership.” I intend for the archival context in the Scope to both elucidate and enrich our editorial board’s perspectives on the future of Columbia’s leadership. 
+                This Scope is an invitation to probe questions of preprofessionalism, not an all-encompassing record of all the ways the University has contended with preprofessionalism. Our hope is that this Scope helps you situate your own college experience within a wider conversation about the meaning and charge of higher education. 
                 </p>
 
                 <p>Sincerely,</p>
 
                 <p>Su Ertekin-Taner</p>
 
-                <p>Deputy Projects Editor</p>
-
+                <p>Deputy Editor of Projects </p>
             </Body>
         </LetterWrap>
     );

@@ -2,6 +2,7 @@ import Navbar from "../components/Navbar";
 import Heading from "./Heading";
 import LetterEditor from "../components/LetterEditor";
 import Articles from "../components/Articles";
+import NewArticles from "../components/NewArticles";
 import styled from "styled-components";
 
 const Wrapper = styled.div`
@@ -14,7 +15,8 @@ const Home = () => {
         <Navbar/>
         <Heading/>
         <LetterEditor />
-        <Articles/>
+        {/* <Articles/> */}
+        <NewArticles />
       </Wrapper>
     );
   };
