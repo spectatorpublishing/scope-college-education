@@ -3,11 +3,12 @@ import styled from 'styled-components';
 import Navbar from "../components/Navbar";
 
 const CoverWrapper = styled.div`
-    background:url(https://www.columbiaspectator.com/resizer/v2/AUOTIX5ZTFC3FD5O567CC3D5NY.jpeg?auth=efa4e7f928fd7b80bcd5aee6ded16efb20fe94f1abfc3d4ae1daf99af66310e9) black;
+    background:url(https://www.columbiaspectator.com/resizer/v2/S5FDMDV42REZZETEMLRVLMILUE.PNG?auth=8ab70ca62dfc6aca14ae914392e5f80e5b68c46db52b0a8d86eb821cabdabe1f) black;
     background-size: cover;
+    margin-top: -15vh;
     background-position: top;
     width:100%;
-    height: 100vh;
+    height: 115vh;
     
     @media (max-width: 500px) {
         width:100%;
