@@ -39,7 +39,6 @@ const GridWrapper = styled.div`
 const ArticleCard = styled.div`
     background: rgba(255,255,255,0.03);
     padding: 0.5rem;
-    border-radius: 8px;
     display: flex;
     flex-direction: column;
     align-items: stretch;
@@ -52,43 +51,28 @@ const ArticleLink = styled.a`
     display: block;
 `;
 
-const ImageContainer = styled.div`
-    position: relative;
+const Article = styled.div`
+    background:
+        linear-gradient(
+        rgba(0,0,0,0.5),
+         rgba(0,0,0,0.5)),
+        url(${props => props.image});
+    background-position: center;
+    background-size: cover;
     width: 100%;
-    height: 200px;
+    height: 28vh;
     display: flex;
-    align-items: center;
+    flex-direction: column;
     justify-content: center;
-    overflow: hidden;
-`;
-
-const ArticleImage = styled.img`
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
-`;
-
-const Placeholder = styled.div`
-    position: absolute;
-    width: 100%;
-    height: 100%;
-    display: flex;
     align-items: center;
-    justify-content: center;
     text-align: center;
-    padding: 1rem;
-    background: rgba(255,255,255,0.04);
-    color: #fff;
+    position: relative;
 `;
 
 const ArticleTitle = styled.div`
-    position: absolute;
     font-size: 2.3rem;
     text-shadow: 5px 5px 2px black;
     color: white;
-    z-index: 10;
-    text-align: center;
     padding: 0 1rem;
     max-width: 90%;
 
@@ -98,6 +82,17 @@ const ArticleTitle = styled.div`
 
     @media (max-width: 768px) {
         font-size: 1.6rem;
+    }
+`;
+
+const ArticleDate = styled.div`
+    font-size: 1.5rem;
+    color: white;
+    text-shadow: 5px 5px 2px black;
+    margin-top: 0.5rem;
+
+    @media (max-width: 768px) {
+        font-size: 1.2rem;
     }
 `;
 
@@ -114,14 +109,10 @@ const NewArticles = () => {
                 {articles.map((art, idx) => (
                     <ArticleCard key={idx}>
                         <ArticleLink href={art.article_link} target="_blank" rel="noopener noreferrer">
-                            <ImageContainer>
-                                {art.image_url ? (
-                                    <ArticleImage src={art.image_url} alt={art.article_title} />
-                                ) : (
-                                    <Placeholder/>
-                                )}
+                            <Article image={art.image_url}>
                                 <ArticleTitle>{art.article_title}</ArticleTitle>
-                            </ImageContainer>
+                                <ArticleDate>{art.article_date}</ArticleDate>
+                            </Article>
                         </ArticleLink>
                     </ArticleCard>
                 ))}

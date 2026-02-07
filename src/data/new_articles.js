@@ -6,7 +6,7 @@ export const articledata = {
         article_date: "November 18, 1965"
     },
     "1" : {
-        image_url: "",
+        image_url: "https://www.columbiaspectator.com/resizer/v2/YUWRB4S5KVFAPBYCWN25P5DTG4.jpg?auth=606a80a0c3c66977e0808c717cfcbcb4295b6f1d43559b49008978a9802f6509",
         article_title: "Fear for the liberal arts",
         article_link: "https://archive-publications.library.columbia.edu/?a=d&d=cs19831011-01.2.17&srpos=4&e=-------en-20-cs-1--txt-txIN-preprofessionalism------",
         article_date: "October 11, 1983"
@@ -30,7 +30,7 @@ export const articledata = {
         article_date: "October 4, 2010"
     },
     "5" : {
-        image_url: "",
+        image_url: "https://www.columbiaspectator.com/resizer/v2/YUWRB4S5KVFAPBYCWN25P5DTG4.jpg?auth=606a80a0c3c66977e0808c717cfcbcb4295b6f1d43559b49008978a9802f6509",
         article_title: "Offer credit for internships",
         article_link: "https://archive-publications.library.columbia.edu/?a=d&d=cs20101018-01.2.17&srpos=11&e=-------en-20--1--txt-txIN-pre%252Dprofessionalism------",
         article_date: "October 18, 2010"

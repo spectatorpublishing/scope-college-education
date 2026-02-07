@@ -72,7 +72,8 @@ const Title = styled.div`
     font-size: 4rem;
     text-align: center;
     width: 100%;
-
+    padding: 0 2rem;
+    box-sizing: border-box;
     @media (min-width: 1820px){
         font-size: 6rem;
     }
@@ -139,7 +140,7 @@ const Heading = () => {
                 </div>
                 <Headline>
                     <SectionTitle>OPINION ARCHIVE</SectionTitle>
-                    <Title>‘At the Helm’: Examining Past Presidential Leadership and Governance at Columbia
+                    <Title>Degrees of ambition: Mapping preprofessional pressure at Columbia
                     </Title>
                     <Credits>
                         <p>Illustration By Ramona Delyser</p>
