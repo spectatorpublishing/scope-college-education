@@ -109,7 +109,7 @@ const NewArticles = () => {
                 {articles.map((art, idx) => (
                     <ArticleCard key={idx}>
                         <ArticleLink href={art.article_link} target="_blank" rel="noopener noreferrer">
-                            <Article image={art.image_url}>
+                            <Article image={art.article_source}>
                                 <ArticleTitle>{art.article_title}</ArticleTitle>
                                 <ArticleDate>{art.article_date}</ArticleDate>
                             </Article>
