@@ -144,8 +144,8 @@ const Heading = () => {
                     <Title>Degrees of ambition: Mapping preprofessional pressure at Columbia
                     </Title>
                     <Credits>
-                        <p>Illustration By Ramona Delyser</p>
-                        <p>Engineering By Noel Negron</p>
+                        <p>Illustration By Saumya Chaudhry</p>
+                        <p>Engineering By Annie Dong and Nicholas Ye</p>
                     </Credits>
                 </Headline>
             </CoverWrapper>
