@@ -3,7 +3,7 @@ import styled from 'styled-components';
 import Navbar from "../components/Navbar";
 
 const CoverWrapper = styled.div`
-    background:url(https://www.columbiaspectator.com/resizer/v2/S5FDMDV42REZZETEMLRVLMILUE.PNG?auth=8ab70ca62dfc6aca14ae914392e5f80e5b68c46db52b0a8d86eb821cabdabe1f) black;
+    background: linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.5)), url(https://www.columbiaspectator.com/resizer/v2/S5FDMDV42REZZETEMLRVLMILUE.PNG?auth=8ab70ca62dfc6aca14ae914392e5f80e5b68c46db52b0a8d86eb821cabdabe1f) black;
     background-size: cover;
     margin-top: -15vh;
     background-position: top;
@@ -72,9 +72,13 @@ const Title = styled.div`
     font-family: 'Quattrocento, sans-serif';
     font-size: 4rem;
     text-align: center;
-    width: 100%;
     padding: 0 2rem;
     box-sizing: border-box;
+
+    max-width: 1200px;
+    text-align: center;
+    margin: auto;
+
     @media (min-width: 1820px){
         font-size: 6rem;
     }

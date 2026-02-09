@@ -1,7 +1,6 @@
 import Navbar from "../components/Navbar";
 import Heading from "./Heading";
 import LetterEditor from "../components/LetterEditor";
-import Articles from "../components/Articles";
 import NewArticles from "../components/NewArticles";
 import styled from "styled-components";
 
